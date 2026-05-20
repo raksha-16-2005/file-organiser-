@@ -1,0 +1,302 @@
+[
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_12.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_12.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_06.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_06.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_14.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_14.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_01.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_01.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_07.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/AGREEMENT_DEADLINE_RENEWAL/doc_07.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_10.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/REVIEW_ANNUAL/doc_10.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_13.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_13.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_03.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_03.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_09.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/REVIEW_ANNUAL/doc_09.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_00.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/REVIEW_ANNUAL/doc_00.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_11.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/NOTIFICATION_HOLIDAY_WELCOME/doc_11.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_02.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/PROJECT/doc_02.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_05.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/NOTIFICATION_HOLIDAY_WELCOME/doc_05.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_08.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_08.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_04.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/MILESTONE_LUNCH_FRIDAY/doc_04.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_12.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LSTM_SERIES_EDGE/doc_12.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_06.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/ENSEMBLE_TREE_IMPORTANCE/doc_06.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_14.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_14.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_01.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/MAPS_IMAGE_FEATURE/doc_01.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_07.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_07.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_10.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_10.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_13.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/RECONSTRUCTION_REPRESENTATION_VARIATIONAL/doc_13.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_03.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_03.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_09.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LATENT/doc_09.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_00.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LEARNING_GRADIENT_DESCENT/doc_00.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_11.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/ENSEMBLE_TREE_IMPORTANCE/doc_11.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_02.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LSTM_SERIES_EDGE/doc_02.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_05.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/MACHINE/doc_05.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_08.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_08.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_04.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/POLICY_MARKOVREINFORCEMENT/doc_04.txt",
+    "ts": "2026-05-20T06:32:47"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_12.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_12.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_06.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_06.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_14.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_14.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_01.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_01.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_07.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/AGREEMENT_DEADLINE_RENEWAL/doc_07.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_10.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/REVIEW_ANNUAL/doc_10.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_13.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_13.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_03.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_03.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_09.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/REVIEW_ANNUAL/doc_09.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_00.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/REVIEW_ANNUAL/doc_00.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_11.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/NOTIFICATION_HOLIDAY_WELCOME/doc_11.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_02.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/PROJECT/doc_02.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_05.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/NOTIFICATION_HOLIDAY_WELCOME/doc_05.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_08.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_08.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/emails/doc_04.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/MILESTONE_LUNCH_FRIDAY/doc_04.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_12.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LSTM_SERIES_EDGE/doc_12.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_06.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/ENSEMBLE_TREE_IMPORTANCE/doc_06.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_14.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_14_2.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_01.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/MAPS_IMAGE_FEATURE/doc_01.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_07.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_07.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_10.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_10.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_13.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/RECONSTRUCTION_REPRESENTATION_VARIATIONAL/doc_13.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_03.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_03_2.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_09.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LATENT/doc_09.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_00.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LEARNING_GRADIENT_DESCENT/doc_00.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_11.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/ENSEMBLE_TREE_IMPORTANCE/doc_11.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_02.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/LSTM_SERIES_EDGE/doc_02.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_05.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/MACHINE/doc_05.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_08.txt",
+    "dst": "/tmp/test_organiser_dest/emails/2026/DECISION_ATTENTION_BATCH/doc_08_2.txt",
+    "ts": "2026-05-20T06:33:10"
+  },
+  {
+    "src": "/tmp/test_organiser_src/research/doc_04.txt",
+    "dst": "/tmp/test_organiser_dest/research/2026/POLICY_MARKOVREINFORCEMENT/doc_04.txt",
+    "ts": "2026-05-20T06:33:10"
+  }
+]
